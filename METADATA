@@ -1,0 +1,16 @@
+name: "vulkan-shader-profiler"
+description:
+    "Perfetto-based profiler for Vulkan shader"
+
+third_party {
+homepage: "https://github.com/google/vulkan-shader-profiler"
+  identifier {
+    type: "Archive"
+    value: "https://github.com/google/vulkan-shader-profiler"
+    primary_source: true
+    version: "84432c0889ade5c045166205d7c79eedb025eb66"
+  }
+  version: "84432c0889ade5c045166205d7c79eedb025eb66"
+  last_upgrade_date { year: 2026 month: 7 day: 9 }
+  license_type: NOTICE
+}
