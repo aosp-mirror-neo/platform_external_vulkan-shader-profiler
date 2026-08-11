@@ -1,16 +1,21 @@
-name: "vulkan-shader-profiler"
-description:
-    "Perfetto-based profiler for Vulkan shader"
+# This project was upgraded with external_updater.
+# Usage: tools/external_updater/updater.sh update external/vulkan-shader-profiler
+# For more info, check https://cs.android.com/android/platform/superproject/main/+/main:tools/external_updater/README.md
 
+name: "vulkan-shader-profiler"
+description: "Perfetto-based profiler for Vulkan shader"
 third_party {
-homepage: "https://github.com/google/vulkan-shader-profiler"
+  license_type: NOTICE
+  last_upgrade_date {
+    year: 2026
+    month: 8
+    day: 10
+  }
+  homepage: "https://github.com/google/vulkan-shader-profiler"
   identifier {
     type: "Archive"
     value: "https://github.com/google/vulkan-shader-profiler"
+    version: "c30e088350f11e8394b1a2c49183d8f87c896417"
     primary_source: true
-    version: "84432c0889ade5c045166205d7c79eedb025eb66"
   }
-  version: "84432c0889ade5c045166205d7c79eedb025eb66"
-  last_upgrade_date { year: 2026 month: 7 day: 9 }
-  license_type: NOTICE
 }
